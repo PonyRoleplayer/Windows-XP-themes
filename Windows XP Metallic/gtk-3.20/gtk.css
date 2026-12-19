@@ -1850,13 +1850,17 @@ separator {
 spinbutton button {
   min-width: 0;
   min-height: 0;
-  padding: 0 1px;
-  border: none;
+  padding: 0;
+  border-style: solid;
+  border-width: 0 1px;
+  background-origin: border-box;
+  background-clip: border-box;
   border-radius: 0;
   outline-style: none;
   -gtk-icon-transform: scale(0);
   background-repeat: no-repeat; }
   spinbutton button, spinbutton button:hover, spinbutton button:focus, spinbutton button:active, spinbutton button:disabled {
+    border-color: transparent;
     box-shadow: none;
     background-color: transparent; }
   spinbutton button.up {
@@ -1890,16 +1894,17 @@ spinbutton.horizontal {
     background-position: 6px 5px, 1px 3px, 0 2px; }
   spinbutton.horizontal button.down {
     margin: 13px 1px -1px 1px;
-    background-size: 7px 11px, 16px 14px, 18px 15px;
-    background-position: 6px 100%, 1px 100%, 0 100%; }
-    spinbutton.horizontal button.down, spinbutton.horizontal button.down:focus {
-      box-shadow: inset 0 -3px #9495a2, inset 0 -2px #FFFFFF, inset 0 -1px #7f9db9; }
-    spinbutton.horizontal button.down:hover, spinbutton.horizontal button.down:active {
-      box-shadow: inset 0 -3px #5b6665, inset 0 -2px #FFFFFF, inset 0 -1px #7f9db9; }
+    background-size: 18px 1px, 18px 2px, 18px 3px, 7px 11px, 16px 14px, 18px 15px;
+    background-position: 0 100%, 0 100%, 0 100%, 6px 100%, 1px 100%, 0 100%;
+    background-image: linear-gradient(#7f9db9, #7f9db9), linear-gradient(#FFFFFF, #FFFFFF), linear-gradient(#9495a2, #9495a2), url("assets/spin-down.png"), linear-gradient(to bottom, #ffffff 3%, #ffffff 9%, #fbfcfc 15%, #f4f4f7 21%, #f4f4f7 26%, #d9dae4 44%, #d9dae4 50%, #d1d2e0 56%, #cccddb 62%, #cbccda 91%, #d9dae4 97%), linear-gradient(#9495a2, #9495a2); }
+    spinbutton.horizontal button.down:hover {
+      background-image: linear-gradient(#7f9db9, #7f9db9), linear-gradient(#FFFFFF, #FFFFFF), linear-gradient(#5b6665, #5b6665), url("assets/spin-down.png"), linear-gradient(to bottom, #ffffff 3%, #ffffff 32%, #fbfbff 38%, #efeff9 44%, #efeff9 50%, #e2e3f0 56%, #d7d8eb 62%, #d1d2e4 68%, #cfd1e3 79%, #cfd1e3 91%, #d9dae4 97%), linear-gradient(#5b6665, #5b6665); }
+    spinbutton.horizontal button.down:active {
+      background-image: linear-gradient(#7f9db9, #7f9db9), linear-gradient(#FFFFFF, #FFFFFF), linear-gradient(#5b6665, #5b6665), url("assets/spin-down.png"), linear-gradient(to top, #ffffff 3%, #ffffff 9%, #fbfcfc 15%, #f4f4f7 21%, #f4f4f7 26%, #d9dae4 44%, #d9dae4 50%, #d1d2e0 56%, #cccddb 62%, #cbccda 91%, #d9dae4 97%), linear-gradient(#5b6665, #5b6665); }
     spinbutton.horizontal button.down:disabled {
-      box-shadow: inset 0 -3px #c4c3bf, inset 0 -2px #FFFFFF, inset 0 -1px #7f9db9; }
+      background-image: linear-gradient(#7f9db9, #7f9db9), linear-gradient(#FFFFFF, #FFFFFF), linear-gradient(#c4c3bf, #c4c3bf), url("assets/spin-down-insensitive.png"), linear-gradient(#f1f1ed, #f1f1ed), linear-gradient(#c4c3bf, #c4c3bf); }
   spinbutton.horizontal:disabled button.down:disabled {
-    box-shadow: inset 0 -3px #c4c3bf, inset 0 -2px #FFFFFF, inset 0 -1px #c4c3bf; }
+    background-image: linear-gradient(#c4c3bf, #c4c3bf), linear-gradient(#FFFFFF, #FFFFFF), linear-gradient(#c4c3bf, #c4c3bf), url("assets/spin-down-insensitive.png"), linear-gradient(#f1f1ed, #f1f1ed), linear-gradient(#c4c3bf, #c4c3bf); }
 spinbutton.vertical button {
   min-height: 18px;
   border: 1px solid #7f9db9; }
@@ -3435,6 +3440,29 @@ button:link:hover > label, button:link:hover > label:visited, button:link:hover 
 button:link:disabled > label, button:link:disabled > label:link, button:link:disabled > label:backdrop, button:visited:disabled > label, button:visited:disabled > label:link, button:visited:disabled > label:backdrop {
   color: #737377;
   text-decoration-line: none; }
+
+#InkSpinScale scale trough {
+  margin: 1px 0 1px 1px;
+  border: solid #FFFFFF;
+  border-width: 1px 1px 2px 1px;
+  border-radius: 0;
+  background-color: #FFFFFF;
+  background-image: none;
+  box-shadow: 0 0 0 1px #7f9db9; }
+  #InkSpinScale scale trough highlight {
+    border: none;
+    border-radius: 0;
+    background-color: #78738D;
+    background-image: none;
+    box-shadow: none; }
+  #InkSpinScale scale trough:disabled {
+    border-color: #FFFFFF;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 1px #c4c3bf; }
+#InkSpinScale spinbutton.horizontal entry {
+  margin-right: 3px;
+  padding-top: 1px;
+  padding-bottom: 2px; }
 
 /* GTK NAMED COLORS - use responsibly! */
 /* widget text/foreground color */
