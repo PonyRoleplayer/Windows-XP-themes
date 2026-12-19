@@ -5,30 +5,31 @@ Most visual styles from Windows XP brought back to life for Linux desktops
 
 ### Previews
 Embedded
+![EMBEDDED](screenshots/embedded.png)
 
 
 Luna
-![LUNA](https://github.com/user-attachments/assets/8f3f9557-8e88-49f7-8e06-7f81186d79cc)
+![LUNA](screenshots/luna.png)
 
 
 Homestead
-![HOMESTEAD](https://github.com/user-attachments/assets/077c7c80-9362-4d98-aac8-4a874cf02da1)
+![HOMESTEAD](screenshots/olive.png)
 
 
 Metallic
-![METALLIC](https://github.com/user-attachments/assets/c69a1e10-a4fe-4173-a7f1-01df917ab387)
+![METALLIC](screenshots/metal.png)
 
 
 Royale
-![ROYALE](https://github.com/user-attachments/assets/d5a99155-4a4d-488f-ad04-d65497cd856d)
+![ROYALE](screenshots/royale.png)
 
 
 Royale Dark (Noir)
-![ROYALE_DARK](https://github.com/user-attachments/assets/a401a245-aeea-44ac-9f9f-a386571bb233)
+![ROYALE_DARK](screenshots/royale-dark.png)
 
 
 Zune
-![ZUNE](https://github.com/user-attachments/assets/7f9fc65b-e9e6-49a4-b518-0d8d071ad44b)
+![ZUNE](screenshots/zune.png)
 
 
 ### Supported platforms
