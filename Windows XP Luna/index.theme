@@ -1,11 +1,11 @@
 [Desktop Entry]
 Type=X-GNOME-Metatheme
-Name=Windows XP Luna
+Name=Windows XP Luna mint
 Comment=Windows XP Luna theme for Linux OSes
 Encoding=UTF-8
 
 [X-GNOME-Metatheme]
-GtkTheme=Windows XP Luna
+GtkTheme=Windows XP Luna mint
 MetacityTheme=Windows XP Luna
 IconTheme=Windows XP
 CursorTheme=DMZ-White
